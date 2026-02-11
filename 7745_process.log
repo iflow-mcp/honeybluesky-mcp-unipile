@@ -1,0 +1,2 @@
+[2026-02-11T13:25:11+00:00] [SUCCESS] 步骤1: 获取项目 - Fork并克隆项目成功: https://github.com/honeybluesky/mcp-unipile
+[2026-02-11T13:27:24+00:00] [SUCCESS] 步骤3: 本地测试 - 测试成功，使用环境变量: UNIPILE_DSN=test.unipile.com:12345, UNIPILE_API_KEY=test-key-12345
